@@ -1,0 +1,12 @@
+<resources>
+    <!-- Light theme without the action bar, so only the login screen is shown. -->
+    <style name="Theme.NUorderingsystem" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/nu_blue</item>
+        <item name="colorPrimaryVariant">@color/nu_blue</item>
+        <item name="colorSecondary">@color/nu_gold</item>
+        <item name="colorAccent">@color/nu_blue</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>
