@@ -14,10 +14,6 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
-    // Hardcoded credentials are for classroom demonstration only.
-    private static final String VALID_USERNAME = "student";
-    private static final String VALID_PASSWORD = "12345";
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -43,7 +39,7 @@ public class MainActivity extends AppCompatActivity {
             String password = edtPassword.getText().toString();
 
             // Empty fields never match, so they fall into the else branch as well.
-            if (username.equals(VALID_USERNAME) && password.equals(VALID_PASSWORD)) {
+            if (LoginValidator.isValid(username, password)) {
                 Toast.makeText(MainActivity.this,
                         R.string.login_success,
                         Toast.LENGTH_SHORT).show();
