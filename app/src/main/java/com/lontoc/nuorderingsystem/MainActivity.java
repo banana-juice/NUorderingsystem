@@ -32,6 +32,7 @@ public class MainActivity extends AppCompatActivity {
         EditText edtUsername = findViewById(R.id.edtUsername);
         EditText edtPassword = findViewById(R.id.edtPassword);
         Button btnLogin = findViewById(R.id.btnLogin);
+        Button btnRegisterLink = findViewById(R.id.btnRegisterLink);
 
         // The click is the event; the listener handles it.
         btnLogin.setOnClickListener(v -> {
@@ -57,5 +58,9 @@ public class MainActivity extends AppCompatActivity {
                         Toast.LENGTH_SHORT).show();
             }
         });
+
+        // Explicit Intent: open the registration flow.
+        btnRegisterLink.setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, RegistrationActivity.class)));
     }
 }

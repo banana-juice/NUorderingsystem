@@ -25,6 +25,15 @@
         <activity
             android:name=".OrderSummaryActivity"
             android:exported="false" />
+        <activity
+            android:name=".RegistrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConfirmationActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

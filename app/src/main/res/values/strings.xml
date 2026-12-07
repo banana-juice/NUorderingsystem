@@ -31,4 +31,37 @@
     <!-- Sharing -->
     <string name="share_title">Share Order</string>
     <string name="share_text">My order: %1$s (₱%2$.2f) - Customer: %3$s</string>
+
+    <!-- Registration -->
+    <string name="button_register">Create an account</string>
+    <string name="title_registration">Registration</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_address">Address</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_contact">Contact number</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="button_register_submit">Register</string>
+    <string name="error_name">Enter your name</string>
+    <string name="error_address">Enter your address</string>
+    <string name="error_email">Enter a valid email</string>
+    <string name="error_contact">Use 09 followed by 9 digits</string>
+    <string name="error_password">Use at least %1$d characters</string>
+    <string name="error_confirm">Passwords do not match</string>
+    <string name="check_all_fields">Check all fields</string>
+
+    <!-- Profile -->
+    <string name="title_profile">Profile</string>
+    <string name="label_name">Name</string>
+    <string name="label_address">Address</string>
+    <string name="label_email">Email</string>
+    <string name="label_contact">Contact number</string>
+    <string name="button_confirm">Confirm</string>
+
+    <!-- Confirmation -->
+    <string name="title_confirmation">Confirmation</string>
+    <string name="registration_complete">✓ Registration complete</string>
+    <string name="unknown">Unknown</string>
+    <string name="share_summary">Share summary</string>
+    <string name="registration_summary">Registration complete: %1$s</string>
+    <string name="button_home">Home</string>
 </resources>

@@ -95,5 +95,21 @@
             app:backgroundTint="@color/nu_blue"
             app:cornerRadius="28dp" />
 
+        <!-- Opens the registration flow (Registration, Profile, Confirmation). -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRegisterLink"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/button_register"
+            android:textAllCaps="true"
+            android:textColor="@color/nu_blue"
+            android:textSize="16sp"
+            app:cornerRadius="28dp"
+            app:strokeColor="@color/nu_blue" />
+
     </LinearLayout>
 </ScrollView>
