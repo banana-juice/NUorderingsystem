@@ -17,6 +17,14 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Internal screens: exported=false keeps them private to this app. -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OrderSummaryActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

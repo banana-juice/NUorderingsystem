@@ -1,9 +1,34 @@
 <resources>
     <string name="app_name">NU Ordering System</string>
+
+    <!-- Login -->
     <string name="title_login">NU Ordering System</string>
     <string name="subtitle_login">Welcome! Please login to continue.</string>
     <string name="logo_description">NU Ordering System logo</string>
     <string name="hint_username">Username</string>
     <string name="hint_password">Password</string>
     <string name="button_login">Login</string>
+    <string name="login_success">Login Successful!</string>
+    <string name="login_invalid">Invalid username or password!</string>
+
+    <!-- Dashboard -->
+    <string name="guest">Guest</string>
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="choose_your_food">Choose your food</string>
+    <string name="food_burger">Burger  •  ₱65</string>
+    <string name="food_fries">Fries  •  ₱45</string>
+    <string name="food_iced_tea">Iced Tea  •  ₱35</string>
+    <string name="button_view_order">View Order</string>
+    <string name="button_share_order">Share Order</string>
+    <string name="choose_food_first">Please choose a food first.</string>
+
+    <!-- Order summary -->
+    <string name="title_order_summary">Order Summary</string>
+    <string name="no_food">No food selected</string>
+    <string name="price_format">Price: ₱%1$.2f</string>
+    <string name="customer_format">Customer: %1$s</string>
+
+    <!-- Sharing -->
+    <string name="share_title">Share Order</string>
+    <string name="share_text">My order: %1$s (₱%2$.2f) - Customer: %3$s</string>
 </resources>
