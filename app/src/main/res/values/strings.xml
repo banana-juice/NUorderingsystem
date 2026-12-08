@@ -59,7 +59,7 @@
 
     <!-- Confirmation -->
     <string name="title_confirmation">Confirmation</string>
-    <string name="registration_complete">✓ Registration complete</string>
+    <string name="registration_complete">Registration complete</string>
     <string name="unknown">Unknown</string>
     <string name="share_summary">Share summary</string>
     <string name="registration_summary">Registration complete: %1$s</string>
